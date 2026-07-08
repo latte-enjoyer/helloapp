@@ -7,3 +7,6 @@ def greetBlack():
 
 
 print("hello everyone")
+
+func_hello()
+greetBlack()
